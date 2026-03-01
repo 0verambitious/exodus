@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "conv-001",
+      "title": "Test Conversation One",
+      "create_time": "2025-07-25T10:00:00.000000",
+      "update_time": "2025-07-25T11:00:00.000000"
+    },
+    {
+      "id": "conv-002",
+      "title": "Test Conversation Two",
+      "create_time": "2025-07-25T12:00:00.000000",
+      "update_time": "2025-07-25T13:00:00.000000"
+    }
+  ],
+  "total": 2,
+  "limit": 100,
+  "offset": 0
+}

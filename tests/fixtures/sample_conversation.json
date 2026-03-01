@@ -1,0 +1,62 @@
+{
+  "title": "Test Conversation",
+  "create_time": 1710000000.0,
+  "update_time": 1710001000.0,
+  "current_node": "msg-assistant-1",
+  "is_archived": false,
+  "mapping": {
+    "root-node": {
+      "id": "root-node",
+      "message": null,
+      "parent": null,
+      "children": ["msg-system-1"]
+    },
+    "msg-system-1": {
+      "id": "msg-system-1",
+      "message": {
+        "id": "msg-system-1",
+        "author": {"role": "system"},
+        "content": {
+          "content_type": "text",
+          "parts": ["You are ChatGPT."]
+        },
+        "create_time": 1710000000.0,
+        "metadata": {}
+      },
+      "parent": "root-node",
+      "children": ["msg-user-1"]
+    },
+    "msg-user-1": {
+      "id": "msg-user-1",
+      "message": {
+        "id": "msg-user-1",
+        "author": {"role": "user"},
+        "content": {
+          "content_type": "text",
+          "parts": ["What is the capital of France?"]
+        },
+        "create_time": 1710000100.0,
+        "metadata": {}
+      },
+      "parent": "msg-system-1",
+      "children": ["msg-assistant-1"]
+    },
+    "msg-assistant-1": {
+      "id": "msg-assistant-1",
+      "message": {
+        "id": "msg-assistant-1",
+        "author": {"role": "assistant"},
+        "content": {
+          "content_type": "text",
+          "parts": ["The capital of France is Paris."]
+        },
+        "create_time": 1710000200.0,
+        "metadata": {
+          "model_slug": "gpt-4"
+        }
+      },
+      "parent": "msg-user-1",
+      "children": []
+    }
+  }
+}

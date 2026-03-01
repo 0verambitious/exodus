@@ -1,0 +1,5 @@
+{
+  "bearer_token": "paste-your-token-here",
+  "account_id": "your-account-id",
+  "device_id": "your-device-id"
+}
